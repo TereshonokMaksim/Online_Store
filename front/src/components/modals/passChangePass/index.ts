@@ -1,0 +1,1 @@
+export { PassChangePass } from "./PassChangePass"

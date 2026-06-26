@@ -1,0 +1,48 @@
+.inputLabelBlock{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.inputLabelBlock label{
+    color: rgba(12, 18, 42, 1);
+    font-size: 14px;
+    height: 16px;
+}
+
+.inputGenericStyles{
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    border: 1px solid rgba(206, 208, 212, 1);
+    border-radius: 4px;
+    background-color: white;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.inputGenericStyles::placeholder{
+    color: rgba(158, 160, 170, 1);
+}
+
+.errorInputGen{
+    border-color: rgba(182, 45, 17, 1);
+}
+
+.errorInputText{
+    text-align: left;
+    font-size: 14px;
+    color: rgba(182, 45, 17, 1);
+}
+
+.inputEyeThingy{
+    position: absolute;
+    right: 20px;
+    bottom: 12px;
+}
+
+.inputEyeThingy:hover{
+    cursor: pointer;
+}

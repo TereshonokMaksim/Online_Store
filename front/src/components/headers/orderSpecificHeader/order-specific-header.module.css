@@ -1,0 +1,45 @@
+.header {
+	position: fixed;
+	left: 5vw;
+	top: 43px;
+	width: 90vw;
+	height: fit-content;
+	background: #ffffff88;
+	border-bottom: 1px solid #E4E4E7;
+	border-radius: 62px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 22px 40px;
+	box-sizing: border-box;
+	z-index: 10;
+	backdrop-filter: blur(64px);
+}
+
+.logoBlock {
+  	cursor: pointer;
+}
+
+.logoBlock img {
+  	height: 100%;
+}
+
+.nav {
+	width: 261px; 	
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+    min-height: 20px;
+}
+
+.specificOrderTitle{
+    width: 100%;
+    font-size: 14px;
+    font-family: "GTWP Medium";
+    color: rgba(158, 160, 170, 1);
+    text-align: start;
+}
+
+.specificOrderTitle:hover{
+    cursor: pointer;
+}

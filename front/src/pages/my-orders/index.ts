@@ -1,0 +1,1 @@
+export {OrdersCabinetPage} from "./Page"

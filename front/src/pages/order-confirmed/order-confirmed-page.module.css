@@ -1,0 +1,26 @@
+
+.page{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    background-color: rgba(205, 213, 221, 1);
+    z-index: 0;
+}
+
+.OCTitle{
+    font-family: "GTWP Bold", sans-serif;
+    font-size: 60px;
+    color: white;
+    text-align: center;
+}
+
+.OCThanks{
+    font-size: 16px;
+    color: rgba(61, 65, 85, 1);
+    text-align: center;
+}

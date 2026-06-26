@@ -1,0 +1,336 @@
+main{
+    background-color: white;
+}
+
+.page{
+    display: flex;
+    width: 90vw;
+    /* height: 100%; */
+    flex-direction: row;
+    background-color: white;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding-top: 151px;
+    /* padding-right: 768px; */
+}
+
+.orderConfirmLeft{
+    width: 44vw;
+    display: flex;
+    flex-direction: column;
+    gap: 44px;   
+}
+
+.orderFiller{
+    width: 44vw;
+}
+
+.orderConfirmRight{
+    position: fixed;
+    top: 151px;
+    right: 5vw;
+    width: 44vw;
+    z-index: 20;
+    background-color: white;
+}
+
+.ordConfTitle{
+    color: rgba(12, 18, 42, 1);
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+.ordConfMain{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.ordConfMain hr{
+    color: rgba(205, 213, 221, 1);
+    width: 100%;
+}
+
+.ordConfMain h2{
+    font-size: 24px;
+    color: rgba(12, 18, 42, 1);
+}
+
+.orderCheckContacts, .orderCheckPayment, .orderCheckDelivery{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.orderCheckInput{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid rgba(206, 208, 212, 1);
+    padding: 7px 16px 16px 16px;
+}
+
+.currentDelivery{
+    border-color: rgba(61, 65, 85, 1);
+}
+
+.orderCheckActive{
+    border-color: rgba(61, 65, 85, 1);
+}
+
+.checkInputBody{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.checkInputHead{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.checkInputHead input {
+    width: 20px;
+    height: 20px;
+}
+
+.checkInputHead label {
+    color: rgba(12, 18, 42, 1);
+    font-size: 16px;
+    font-family: "GTWP Medium", sans-serif;
+}
+
+.checkInputHead svg{
+    width: 20px;
+    height: 20px;
+}
+
+.checkBodyCity{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: start;
+}
+
+.checkBodyCityList{
+    border-bottom: 1px solid rgba(12, 18, 42, 1);
+    color: rgba(12, 18, 42, 1);
+    font-size: 14px;
+}
+
+.checkInputBodyEnd{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.checkInputBodyEnd label {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.checkInputBodyEnd label input{
+    width: 20px;
+    height: 20px;
+}
+
+.checkInputHead img{
+    width: 246px;
+    height: 32px;
+}
+
+/* RIGHT */
+
+.orderConfirmRight{
+    border-radius: 10px;
+    border: 1px solid rgba(206, 208, 212, 1);
+    height: fit-content;
+}
+
+.actualCartModal{
+    position: fixed;
+    top: 120px;
+    right: 120px;
+    box-shadow: 0px 4px 6px -2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    width: 638px;
+    gap: 16px;
+}
+
+.orderConfirmHead{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    padding: 24px 16px;
+}
+
+.orderConfirmBodyM{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 16px;
+
+}
+
+.titleCartModal{
+    width: 100%;
+    font-size: 20px;
+    font-family: "GTWP Bold", sans-serif;
+    color: rgba(12, 18, 42, 1);
+}
+
+.buttonBlockModal{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+}
+
+.blankCartText{
+    color: rgba(109, 113, 127, 1);
+    font-size: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+}
+
+.cartModalSplit{
+    color: black;
+    width: 100%;
+}
+
+.productCardCartM{
+    display: flex;
+    flex-direction: row;
+    gap: 26px;
+    padding: 8px;
+    width: 100%;
+}
+
+.productImageCartM{
+    padding: 0px 10px;
+    background-color: rgba(244, 244, 244, 1);
+    border-radius: 6px;
+    height: 86px;
+    width: 106px;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+.productDescCartM{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+}
+
+.productTextsCartM{
+    width: 54.5%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.productTitleCartM{
+    color: rgba(12, 18, 42, 1);
+    font-size: 24px;
+    font-family: "GTWP Medium", sans-serif;
+    max-width: 100%;
+    text-wrap: wrap;
+}
+
+.productControlCartM{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.productButtonCartM{
+    background-color: transparent;
+    width: 36px;
+    height: 36px;
+    font-size: 24px;
+    color: rgba(12, 18, 42, 1);
+    border: 1.5px solid rgba(231, 231, 234, 1);
+    border-radius: 100px;
+    color: rgba(61, 65, 85, 1);
+}
+
+.productAmountCartM{
+    font-size: 24px;
+    color: rgba(12, 18, 42, 1);
+}
+
+.productModalContainer{
+    width: 100%;
+    max-height: 380px;
+    overflow: auto;
+}
+
+.priceBlockModal{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.priceBlockWrap{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.priceBlockPart{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.priceBlockName{
+    font-size: 16px;
+    color: rgba(12, 18, 42, 1);
+}
+
+.priceBlockValue{
+    font-family: "GTWP Medium", sans-serif;
+    font-size: 20px;
+    color: rgba(182, 45, 17, 1);    
+}
+
+.priceBlockOverline{
+    font-size: 16px;
+    color: rgba(12, 18, 42, 1);
+    text-decoration: line-through;
+}
+
+.priceBlockDiscount{
+    color: rgba(158, 160, 170, 1);
+    font-size: 16px;
+}
+
+.priceBlockFinal{
+    font-size: 20px;
+    color: rgba(182, 45, 17, 1);
+}
+
+.confirmOrderation{
+    font-family: "GTWP Regular", sans-serif;
+    letter-spacing: 9%;
+}

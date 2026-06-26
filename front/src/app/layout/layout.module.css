@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "GTWP Regular", sans-serif;
+}
+
+
+#root{
+    overflow: visible;
+}
+
+.layout{
+    overflow: visible;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    min-height: 100vh;
+    max-height: fit-content;
+}
+
+body::-webkit-scrollbar{
+    display: none;
+}

@@ -1,0 +1,1 @@
+export { UseGetFetch } from "./generic-get-hook"

@@ -1,0 +1,1 @@
+export { AddressesCabinetPage } from "./Page"
